@@ -1,5 +1,3 @@
-# SMACSS
-
 ```
 stylesheets
 ├── abstracts

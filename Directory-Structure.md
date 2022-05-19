@@ -1,5 +1,3 @@
-# Directory Structure
-
 This is the projects directory structure. See relavant pages for Helpers, SMACSS
 CSS directory structure, info on data directory, and the use off directory
 indexes.

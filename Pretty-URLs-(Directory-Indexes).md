@@ -1,5 +1,3 @@
-## Pretty URLs (Directory Indexes)
-
 Setup with a one liner in `config.rb`:
 
 ``` ruby

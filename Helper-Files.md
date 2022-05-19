@@ -1,5 +1,3 @@
-# Helper files
-
 [Middleman Documentation - Custom Defined Helpers](https://middlemanapp.com/basics/helper-methods/#custom-defined-helpers)
 
 ```

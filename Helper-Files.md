@@ -6,9 +6,9 @@ helpers/
 └── page_title.rb
 ```
 
-### GoogleFonts
+### Fonts
 
-The `GoogleFonts.get_fonts(str|arr|hash) => str` helper takes in a string, list
+The `Fonts::GoogleFonts.get_fonts(str|arr|hash) => str` helper takes in a string, list
 of strings, or a hash with name and weight keys that take both normal and italic
 font faces in arrays, and outputs an html string used in the layout head.
 
@@ -44,7 +44,7 @@ Examples that would be used in `layouts/layout.erb`:
 
 ### PageTitle
 
-The `page_title(nil|str) => str` helper takes in either nothing or a string
+The `PageTitle::page_title(nil|str) => str` helper takes in either nothing or a string
 and outputs a page title. In the first case, the title is return as the base
 title "Document", in the second as "Title • Document", following the a
 "page separator base" pattern. The title is taken in from the [frontmatter](https://middlemanapp.com/basics/frontmatter/):

@@ -1,16 +1,21 @@
 This is the projects directory structure. See relavant pages for Helpers, SMACSS
-CSS directory structure, info on data directory, and the use off directory
+CSS directory structure, info on data directory, and the use of directory
 indexes.
 
 ```
-default
+js-middleman-default
 ├── config.rb
 ├── data
+│   └── layout
+│       ├── base.yml
+│       └── fonts.yml
 ├── Gemfile
 ├── Gemfile.lock
 ├── helpers
 │   ├── fonts.rb
 │   └── page_title.rb
+├── LICENSE
+├── README.md
 └── source
     ├── images
     ├── index.html.erb
@@ -24,8 +29,9 @@ default
         ├── abstracts
         │   └── _index.scss
         ├── base
+        │   ├── _fonts.scss
         │   ├── _index.scss
-        │   └── reset.scss
+        │   └── _reset.scss
         ├── components
         │   └── _index.scss
         ├── layouts
